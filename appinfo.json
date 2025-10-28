@@ -1,0 +1,11 @@
+{
+    "vendor": "BugaBuga",
+    "largeIcon": "largeIcon.png",
+    "icon": "icon.png",
+    "main": "index.html",
+    "id": "com.bugabuga.diafilmy",
+    "title": "Diafilmy",
+    "type": "web",
+    "version": "1.0.7",
+    "disableBackHistoryAPI":true
+}
